@@ -1,0 +1,7 @@
+{
+    "python-envs.pythonProjects": [],
+    "code-runner.executorMap": {
+        "python": "/home/chad/Documents/github/NGIAB_data_preprocess/.venv/bin/python3 -u",
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:venv"
+}
